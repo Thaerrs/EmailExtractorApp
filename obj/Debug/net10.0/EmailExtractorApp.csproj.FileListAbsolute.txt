@@ -1,0 +1,14 @@
+D:\Projects\EmailExtractorApp\bin\Debug\net10.0\EmailExtractorApp.exe
+D:\Projects\EmailExtractorApp\bin\Debug\net10.0\EmailExtractorApp.deps.json
+D:\Projects\EmailExtractorApp\bin\Debug\net10.0\EmailExtractorApp.runtimeconfig.json
+D:\Projects\EmailExtractorApp\bin\Debug\net10.0\EmailExtractorApp.dll
+D:\Projects\EmailExtractorApp\bin\Debug\net10.0\EmailExtractorApp.pdb
+D:\Projects\EmailExtractorApp\obj\Debug\net10.0\EmailExtractorApp.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\EmailExtractorApp\obj\Debug\net10.0\EmailExtractorApp.AssemblyInfoInputs.cache
+D:\Projects\EmailExtractorApp\obj\Debug\net10.0\EmailExtractorApp.AssemblyInfo.cs
+D:\Projects\EmailExtractorApp\obj\Debug\net10.0\EmailExtractorApp.csproj.CoreCompileInputs.cache
+D:\Projects\EmailExtractorApp\obj\Debug\net10.0\EmailExtractorApp.dll
+D:\Projects\EmailExtractorApp\obj\Debug\net10.0\refint\EmailExtractorApp.dll
+D:\Projects\EmailExtractorApp\obj\Debug\net10.0\EmailExtractorApp.pdb
+D:\Projects\EmailExtractorApp\obj\Debug\net10.0\EmailExtractorApp.genruntimeconfig.cache
+D:\Projects\EmailExtractorApp\obj\Debug\net10.0\ref\EmailExtractorApp.dll
